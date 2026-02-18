@@ -1,6 +1,5 @@
 node_modules/
 .idea/
-.planning/
 dist/
 .DS_Store
 *.log
@@ -21,3 +20,6 @@ ideas/
 test-results/
 src-tauri/sidecar/node/*
 !src-tauri/sidecar/node/.gitkeep
+
+# Compiled sebuf gateway bundle (built by scripts/build-sidecar-sebuf.mjs)
+api/[[][[].*.js
